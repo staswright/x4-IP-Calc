@@ -1,0 +1,10 @@
+{
+  "app_id": "ipcalc",
+  "display_name": "IP Calculator",
+  "version": "1.1.0",
+  "author": "IP Calculator project",
+  "description": "IPv4 and IPv6 subnet calculator: network, range, masks, sizes and address type, with subnet splitting and a bit view.",
+  "entry": "index.lua",
+  "api": "2.0",
+  "permissions": []
+}
